@@ -1,0 +1,26 @@
+.messages-page {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+.messages-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.message-card {
+  background: white;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.message-card h3 {
+  margin: 0 0 0.5rem 0;
+}
+
+.message-card p {
+  margin: 0.5rem 0;
+}
